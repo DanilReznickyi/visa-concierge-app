@@ -111,27 +111,30 @@ const styles = StyleSheet.create({
     justifyContent: "flex-start",
     paddingTop: 120, // можно поиграть 100–140, чтобы поймать идеальную позицию
   },
-  visa: {
-    color: "#FFFFFF",
-    fontSize: 68,          // БОЛЬШЕ, чем раньше
-    fontWeight: "900",
-    letterSpacing: 4,      // премиальный кэпс
-    textAlign: "center",
-  },
-  concierge: {
-    color: "#FFFFFF",
-    fontSize: 32,
-    fontWeight: "700",
-    letterSpacing: 4,
-    textAlign: "center",
-    marginTop: 4,
-  },
-  tagline: {
-    color: "#FFFFFF",
-    fontSize: 16,
-    fontWeight: "500",
-    letterSpacing: 3,
-    textAlign: "center",
-    marginTop: 10,
-  },
+	visa: {
+		color: "#FFFFFF",
+		fontSize: 78, // БОЛЬШЕ — как в референсе
+		fontFamily: "Montserrat-ExtraBold",
+		letterSpacing: 6, // больше трекинг для премиальности
+		textAlign: "center",
+	},
+	
+	concierge: {
+		color: "#FFFFFF",
+		fontSize: 38,
+		fontFamily: "Montserrat-SemiBold",
+		letterSpacing: 5,
+		textAlign: "center",
+		marginTop: 8,
+	},
+	
+	tagline: {
+		color: "#FFFFFF",
+		fontSize: 18,
+		fontFamily: "Montserrat-Medium",
+		letterSpacing: 4,
+		textAlign: "center",
+		marginTop: 14,
+	},
+	
 });
